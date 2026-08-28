@@ -50,6 +50,9 @@ em { color: var(--sage); font-style: normal; }
 .about, .work { border-top: 1px solid var(--line); }
 .about { background: var(--cream); }
 .about-content > p { color: var(--muted); font-size: 16px; line-height: 1.7; margin: 32px 0 0; max-width: 570px; }
+.ats-credential { align-items: center; display: flex; gap: 15px; margin-top: 28px; }
+.ats-credential img { background: var(--paper); border-radius: 8px; height: 58px; object-fit: cover; padding: 4px; width: 58px; }
+.ats-credential span { color: var(--muted); font-size: 12px; line-height: 1.5; max-width: 220px; }
 .quick-facts { border-top: 1px solid #cdd5cf; display: flex; gap: 50px; margin-top: 48px; padding-top: 25px; }
 .quick-facts div { display: flex; flex-direction: column; gap: 5px; }
 .quick-facts strong { font-family: var(--serif); font-size: 32px; }
